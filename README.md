@@ -5,12 +5,12 @@
 ![stars](https://img.shields.io/github/stars/stockeh?style=social)
 ![visitors](https://visitor-badge.laobi.icu/badge?page_id=stockeh)
 
-Machine Learning Scientist @ ...
+Research Scientist @ NVIDIA
 
 I obsess with understanding how machines learn and using them for science. My general interests are in:
 
-- generative modeling (diffusion, flow matching, consistency models)
-- interpretability and reasoning architectures
+- learning mechanics and interpretability
+- generative diffusion and flow
 - deep reinforcement learning for control 
 - modeling weather and climate 
 
